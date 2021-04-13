@@ -13,3 +13,5 @@ Googling around, I found this Reddit post that helped. While Reddit does not con
 
 # Better Lesson
 https://betterlesson.com/home?from=bl_landing_plans_cta
+
+Unlike teachers pay teachers, this is not an e-commerce site. The user must log in to be able to view the list of lessons available, in addition to posting a new lesson. There is no filter or sort option but there is a search bar. Cards are used to display the lesson in the list view. The background color is grey, everything in the list view is centered with 1200px width.
