@@ -1,9 +1,9 @@
 | TASK | DELIVERABLE | HOURS ESTIMATE | COMPLETION DATE | DONE |
 |------|-------------|----------------|-----------------|------|
 |Create GitHub Repo|Create GitHub repository and its documentation (Readme, Wiki)|1|April 6|X|
-|Initial Stakeholder Meeting|Meeting with Stakeholders about the app the goal of the app and its functionalities. Update Github wiki with client’s notes.|3|April 6||
-|Similar-like apps research|Analysis of comparable apps. Update wiki with research results.|4|April 6||
-|Create Backlog and MVP|Based on the minimal viable product, generate a backlog feature to be developed. Update wiki with MVP and backlog.|2|April 6||
+|Initial Stakeholder Meeting|Meeting with Stakeholders about the app the goal of the app and its functionalities. Update Github wiki with client’s notes.|3|April 6|X|
+|Similar-like apps research|Analysis of comparable apps. Update wiki with research results.|4|April 6|X|
+|Create Backlog and MVP|Based on the minimal viable product, generate a backlog feature to be developed. Update wiki with MVP and backlog.|2|April 6|X|
 |Digital Prototype|Generate a digital prototype for usability testing.|8|April 13||
 |Usability Testing (digital prototype)|Usability test results on the digital prototype of the app; ID and recommend changes to the app. Update wiki with results of usability testing.|8|April 20||
 |Generate backend of the app|Based on what is needed for the backend, create a backend that the front-end app can use. Document development in Github’s kanban board and wiki.|40|April 27||
