@@ -9,5 +9,6 @@
 
 ### Documents
 
+* [App Architecture](https://github.com/charlesmsy/aceteachers/wiki/Architecture)
 * [Documentation Timeline](https://github.com/charlesmsy/aceteachers/wiki/Documentation-Timeline)
 * [Like App Research](https://github.com/charlesmsy/aceteachers/wiki/Like-App-Research)
