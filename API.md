@@ -1,0 +1,1 @@
+https://dmwxjh34he.execute-api.us-east-1.amazonaws.com/dev/EZAFunc/assignments/
