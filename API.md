@@ -20,3 +20,11 @@ Replace the [assignment_id] field with null instead
 https://dmwxjh34he.execute-api.us-east-1.amazonaws.com/dev/EZAFunc/assignments/null
 
 This will return all results for assignment.
+
+
+### API adjustment needed
+
+Need API to be searchable by assignment grade.
+
+Example of API:
+https://github.com/Cascadia-Connections/orca-stars/wiki/the-OrcaStars-Web-Application-API
