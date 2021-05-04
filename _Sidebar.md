@@ -6,7 +6,7 @@
 
 * [Home](https://github.com/charlesmsy/aceteachers/wiki)
 * [Product Backlog](https://github.com/charlesmsy/aceteachers/wiki/Product-Backlog)
-* [Digital App Prototype](https://github.com/charlesmsy/aceteachers/wiki/Digital-App-Prototype)
+* [Digital App Prototype](https://github.com/charlesmsy/aceteachers/wiki/Digital-App-Prototype-and-Testing-Results)
 * [API](https://github.com/charlesmsy/aceteachers/wiki/API)
 
 ### Diagrams
