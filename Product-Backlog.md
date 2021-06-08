@@ -1,10 +1,14 @@
 ** Priority function in descending order!
-| Issue Name | Description |
-|------------|-------------|
-|List view of assignments|Web app can display list view of items|
-|Detail view of assignments|Web app can display Detail view of items when selecting an item from the lost view|
-|Users can log in | Users can sign up and log into the web app|
-|Users POST function|When logged in users can post new assignments. Note: users should be able to upload any file type|
+| Issue Name | Description | Complete? |
+|------------|-------------|-----------|
+|List view of assignments|Web app can display list view of items|X|
+|Users can log in | Users can sign up and log into the web app using Cognito|X|
+|Update API | Update API to take files|X|
+|Search Bar | Users can search assignments by name and description|X|
+|Aquire Website| Use Route 53 to acquire a domain name and make the web app live|X|
+|Detail view of assignments|Web app can display Detail view of items when selecting an item from the lost view|In Progress|
+|Users POST function|When logged in users can post new assignments. Note: users should be able to upload any file type|In Progress|
+|Logout function | Add a logout button for users|In Progress|
 |Logged in user's list view|When Logged in, users can view a list of their own assignments|
 |Assignment deletion |When Logged in, users can delete items from the list view. Note: users can only delete their own assignments|
 |Logged in user's detail view |When Logged in users can select an item from the list view and see the details|
