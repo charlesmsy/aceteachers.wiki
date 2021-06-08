@@ -18,3 +18,4 @@
 * [Documentation Timeline](https://github.com/charlesmsy/aceteachers/wiki/Documentation-Timeline)
 * [Like App Research](https://github.com/charlesmsy/aceteachers/wiki/Like-App-Research)
 * [Search Bar Research](https://github.com/charlesmsy/aceteachers/wiki/Search-bar-Research)
+* [User Scenarios](https://github.com/charlesmsy/aceteachers/wiki/User-Scenarios)
