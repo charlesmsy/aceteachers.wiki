@@ -6,7 +6,7 @@
 |Update API | Update API to take files|X|
 |Search Bar | Users can search assignments by name and description|X|
 |Aquire Website| Use Route 53 to acquire a domain name and make the web app live|X|
-|Detail view of assignments|Web app can display Detail view of items when selecting an item from the lost view|In Progress|
+|Detail view of assignments|Web app can display Detail view of items when selecting an item from the list view|In Progress|
 |Users POST function|When logged in users can post new assignments. Note: users should be able to upload any file type|In Progress|
 |Logout function | Add a logout button for users|In Progress|
 |Logged in user's list view|When Logged in, users can view a list of their own assignments|
